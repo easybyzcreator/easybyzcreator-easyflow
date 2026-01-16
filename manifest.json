@@ -1,0 +1,22 @@
+
+{
+  "name": "Easy Flow - Digital Sales System",
+  "short_name": "Easy Flow",
+  "description": "Centralize seus serviços e pré-agendamentos em um único lugar.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A1E29",
+  "theme_color": "#00E6A8",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/HTyPqGQB/patitour-87.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/HTyPqGQB/patitour-87.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
